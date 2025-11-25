@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #0d0d0d;
+  color: #e6e6e6;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(90deg, #111 0%, #222 50%, #111 100%);
+  color: #fff;
+  text-align: center;
+  padding: 40px 10px;
+  border-bottom: 3px solid #ff1e1e;
+}
+
+header h1 {
+  font-size: 2.4rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: #ff4747;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00aaff;
+  text-shadow: 0 0 8px #00aaff;
+}
+
+main.contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding: 30px;
+  gap: 30px;
+}
+
+section {
+  flex: 3;
+  min-width: 300px;
+}
+
+article {
+  background: #1a1a1a;
+  margin-bottom: 25px;
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 5px solid #ff1e1e;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(255, 30, 30, 0.2);
+}
+
+article h2 {
+  color: #00aaff;
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+}
+
+article p {
+  color: #dcdcdc;
+  text-align: justify;
+}
+
+aside {
+  flex: 1;
+  background: #141414;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  min-width: 250px;
+}
+
+aside h3 {
+  color: #ff1e1e;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  font-size: 1.1rem;
+}
+
+aside p {
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+footer {
+  background: #111;
+  color: #999;
+  text-align: center;
+  padding: 20px;
+  border-top: 2px solid #222;
+  font-size: 0.9rem;
+}
+
+a.boton {
+  display: inline-block;
+  background: #ff1e1e;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a.boton:hover {
+  background: #00aaff;
+  transform: scale(1.05);
+}
+
+/* ======== SUBPÁGINA (ANIMACIÓN DEL CARRO) ======== */
+#subpagina #pista {
+  position: relative;
+  overflow: hidden;
+  height: 180px;
+  background: linear-gradient(to right, #111, #1a1a1a);
+  border: 2px solid #ff1e1e;
+  border-radius: 10px;
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 10px;
+  box-shadow: 0 0 10px rgba(255, 30, 30, 0.3);
+}
+
+#subpagina #auto {
+  width: 120px;
+  cursor: pointer;
+  transition: transform 0.5s ease-in-out, scale 0.2s ease;
+}
+
+#subpagina #auto:hover {
+  scale: 1.1;
+  filter: drop-shadow(0 0 8px #ff1e1e);
+}
+
+#subpagina #auto.mover {
+  transform: translateX(80vw);
+}
+
+@media (max-width: 800px) {
+  main.contenedor {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  section, aside {
+    flex: 1 1 100%;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  #subpagina #pista {
+    height: 140px;
+    border-width: 1px;
+    margin: 20px auto;
+  }
+
+  #subpagina #auto {
+    width: 90px;
+  }
+}

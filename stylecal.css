@@ -1,0 +1,81 @@
+:root{
+    --bg:#0b0b0b;
+    --panel:#0f0f10;
+    --accent:#1f6feb;
+    --accent-2:#2dd4bf;
+    --text:#e6e6e6;
+    --muted:#9aa0a6;
+    --danger:#ef4444;
+  }
+  
+  /* página */
+  *{box-sizing:border-box}
+  html,body{
+    height:100%;
+    margin:0;
+    font-family: Inter, Roboto, "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(180deg, var(--bg) 0%, #050505 100%);
+    color:var(--text);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+  
+  /* contenedor de la calculadora */
+  .calculator{
+    width:320px;
+    max-width:92vw;
+    margin:36px auto;
+    background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border:1px solid rgba(255,255,255,0.03);
+    border-radius:14px;
+    padding:18px;
+    box-shadow: 0 10px 30px rgba(2,6,23,0.7), inset 0 1px 0 rgba(255,255,255,0.02);
+  }
+  
+  /* pantalla / inputs */
+  .display{
+    width:100%;
+    background:transparent;
+    border:1px solid rgba(255,255,255,0.03);
+    border-radius:8px;
+    padding:10px 12px;
+    margin-bottom:14px;
+    color:var(--text);
+    font-size:18px;
+    outline:none;
+  }
+  
+  /* filas de controles (si usas inputs separados) */
+  .row{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    margin-bottom:10px;
+  }
+  
+  /* rejilla de botones */
+  .buttons-grid{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:10px;
+  }
+  
+  /* estilo general de botones */
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    user-select:none;
+    cursor:pointer;
+    border: none;
+    height:44px;               /* botoncitos pequeños */
+    min-width:44px;
+    padding:0 8px;
+    border-radius:8px;
+    background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.15));
+    color:var(--text);
+    font-weight:600;
+    font-size:15px;
+    transition: transform .08s ease, box-shadow .12s ease, filter .12s ease;
+    box-shadow: 0 3px 8px rgba(2,6,23,0.6);
+  }
